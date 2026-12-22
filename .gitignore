@@ -1,0 +1,67 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.hbs/
+
+# Vivado logs, journals & temp files
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+webtalk*
+usage_statistics_webtalk.*
+
+# Vivado generated synthesis/simulation netlists & checkpoints
+*.dcp
+*.bit
+*_sim_netlist.v
+*_sim_netlist.vhdl
+*_stub.v
+*_stub.vhdl
+*.rld
+*.veo
+*.vho
+
+# Vivado generated IP/BD output products (regenerated from .xci / .bd)
+Ping.srcs/sources_1/ip/*/hdl/
+Ping.srcs/sources_1/ip/*/sim/
+Ping.srcs/sources_1/ip/*/synth/
+Ping.srcs/sources_1/ip/*/simulation/
+Ping.srcs/sources_1/ip/*/misc/
+Ping.srcs/sources_1/ip/*/doc/
+Ping.srcs/sources_1/ip/*/*.xml
+Ping.srcs/sources_1/bd/System/ipshared/
+Ping.srcs/sources_1/bd/System/ip/*/sim/
+Ping.srcs/sources_1/bd/System/ip/*/synth/
+Ping.srcs/sources_1/bd/System/ip/*/*.xml
+
+# Keep IP/BD sources and init files
+!*.xci
+!*.bd
+!*.mif
+!*.coe
+!*.xdc
+
+# Xilinx SDK build outputs & metadata
+Ping.sdk/.metadata/
+Ping.sdk/webtalk/
+Ping.sdk/RemoteSystemsTempFiles/
+Ping.sdk/*/Debug/
+Ping.sdk/*/Release/
+Ping.sdk/*/bootimage/*.bin
+*.o
+*.d
+*.elf
+*.elf.size
+
+# Local IDE / assistant config
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db

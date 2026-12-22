@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="DDS_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="DDS_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="4718390333334fs"></ZoomStartTime>
+      <ZoomEndTime time="4720248333335fs"></ZoomEndTime>
+      <Cursor1Time time="4718740000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="227"></NameColumnWidth>
+      <ValueColumnWidth column_width="228"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="9" />
+   <wvobject fp_name="/DDS_tb/CLK_50M" type="logic">
+      <obj_property name="ElementShortName">CLK_50M</obj_property>
+      <obj_property name="ObjectShortName">CLK_50M</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/Reset" type="logic">
+      <obj_property name="ElementShortName">Reset</obj_property>
+      <obj_property name="ObjectShortName">Reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/Sin" type="array">
+      <obj_property name="ElementShortName">Sin[15:0]</obj_property>
+      <obj_property name="ObjectShortName">Sin[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/Range" type="array">
+      <obj_property name="ElementShortName">Range[18:0]</obj_property>
+      <obj_property name="ObjectShortName">Range[18:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/Sample" type="array">
+      <obj_property name="ElementShortName">Sample[12:0]</obj_property>
+      <obj_property name="ObjectShortName">Sample[12:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/fft_event_frame_started" type="logic">
+      <obj_property name="ElementShortName">fft_event_frame_started</obj_property>
+      <obj_property name="ObjectShortName">fft_event_frame_started</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/fft_event_tlast_unexpected" type="logic">
+      <obj_property name="ElementShortName">fft_event_tlast_unexpected</obj_property>
+      <obj_property name="ObjectShortName">fft_event_tlast_unexpected</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/fft_event_tlast_missing" type="logic">
+      <obj_property name="ElementShortName">fft_event_tlast_missing</obj_property>
+      <obj_property name="ObjectShortName">fft_event_tlast_missing</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DDS_tb/fft_event_data_in_channel_halt" type="logic">
+      <obj_property name="ElementShortName">fft_event_data_in_channel_halt</obj_property>
+      <obj_property name="ObjectShortName">fft_event_data_in_channel_halt</obj_property>
+   </wvobject>
+</wave_config>
